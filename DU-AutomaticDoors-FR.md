@@ -1,5 +1,3 @@
-# DU-AutomaticDoors - Français
-
 ## Introduction
 Ce script LUA permet d'automatiser l'ouverture d'une ou plusieurs portes / champs de force à l'aide d'un détecteur de zone. 
 L'ouverture est protégée par une authentification paramétrable. Chaque passage est enregistré afin de savoir qui est passé et à quelle heure.
